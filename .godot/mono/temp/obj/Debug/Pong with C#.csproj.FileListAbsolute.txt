@@ -1,0 +1,17 @@
+D:\Vika\universiti\IZR_lab\pong\.godot\mono\temp\bin\Debug\Pong with C#.deps.json
+D:\Vika\universiti\IZR_lab\pong\.godot\mono\temp\bin\Debug\Pong with C#.runtimeconfig.json
+D:\Vika\universiti\IZR_lab\pong\.godot\mono\temp\bin\Debug\Pong with C#.dll
+D:\Vika\universiti\IZR_lab\pong\.godot\mono\temp\bin\Debug\Pong with C#.pdb
+D:\Vika\universiti\IZR_lab\pong\.godot\mono\temp\bin\Debug\GodotSharp.dll
+D:\Vika\universiti\IZR_lab\pong\.godot\mono\temp\bin\Debug\GodotSharpEditor.dll
+D:\Vika\universiti\IZR_lab\pong\.godot\mono\temp\obj\Debug\Pong with C#.csproj.AssemblyReference.cache
+D:\Vika\universiti\IZR_lab\pong\.godot\mono\temp\obj\Debug\Pong with C#.GeneratedMSBuildEditorConfig.editorconfig
+D:\Vika\universiti\IZR_lab\pong\.godot\mono\temp\obj\Debug\Pong with C#.AssemblyInfoInputs.cache
+D:\Vika\universiti\IZR_lab\pong\.godot\mono\temp\obj\Debug\Pong with C#.AssemblyInfo.cs
+D:\Vika\universiti\IZR_lab\pong\.godot\mono\temp\obj\Debug\Pong with C#.csproj.CoreCompileInputs.cache
+D:\Vika\universiti\IZR_lab\pong\.godot\mono\temp\obj\Debug\Pong wit.FD1CC33E.Up2Date
+D:\Vika\universiti\IZR_lab\pong\.godot\mono\temp\obj\Debug\Pong with C#.dll
+D:\Vika\universiti\IZR_lab\pong\.godot\mono\temp\obj\Debug\refint\Pong with C#.dll
+D:\Vika\universiti\IZR_lab\pong\.godot\mono\temp\obj\Debug\Pong with C#.pdb
+D:\Vika\universiti\IZR_lab\pong\.godot\mono\temp\obj\Debug\Pong with C#.genruntimeconfig.cache
+D:\Vika\universiti\IZR_lab\pong\.godot\mono\temp\obj\Debug\ref\Pong with C#.dll
