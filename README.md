@@ -1,16 +1,9 @@
 # Pong with C#
 
-A simple Pong game. This demo shows best practices
-for game development in Godot, including
-[signals](https://docs.godotengine.org/en/latest/getting_started/step_by_step/signals.html).
+A simple Pong game from [Godot Assets](https://godotengine.org/asset-library/asset/535). The demo was used to run unit tests and Git practice for lab purposes.
 
-Language: [C#](https://docs.godotengine.org/en/latest/tutorials/scripting/c_sharp/index.html)
+Language: C#
 
-Renderer: GLES 2
-
-Note: There is a GDScript version available [here](https://github.com/godotengine/godot-demo-projects/tree/master/2d/pong).
-
-Check out this demo on the asset library: https://godotengine.org/asset-library/asset/535
 
 ## How does it work?
 
