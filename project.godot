@@ -29,6 +29,10 @@ window/stretch/scale_mode="integer"
 
 project/assembly_name="Pong with C#"
 
+[editor_plugins]
+
+enabled=PackedStringArray("res://addons/gdUnit4/plugin.cfg")
+
 [input]
 
 left_move_down={

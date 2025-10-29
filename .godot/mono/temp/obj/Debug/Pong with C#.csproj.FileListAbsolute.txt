@@ -15,3 +15,4 @@ D:\Vika\universiti\IZR_lab\pong\.godot\mono\temp\obj\Debug\refint\Pong with C#.d
 D:\Vika\universiti\IZR_lab\pong\.godot\mono\temp\obj\Debug\Pong with C#.pdb
 D:\Vika\universiti\IZR_lab\pong\.godot\mono\temp\obj\Debug\Pong with C#.genruntimeconfig.cache
 D:\Vika\universiti\IZR_lab\pong\.godot\mono\temp\obj\Debug\ref\Pong with C#.dll
+D:\Vika\universiti\IZR_lab\pong\.godot\mono\temp\obj\Debug\Pong with C#.sourcelink.json

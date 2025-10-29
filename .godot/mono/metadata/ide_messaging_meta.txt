@@ -1,2 +1,2 @@
-﻿65455
+﻿63054
 C:/Godot/Godot_v4.5-stable_mono_win64/Godot_v4.5-stable_mono_win64.exe

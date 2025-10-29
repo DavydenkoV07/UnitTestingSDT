@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Pong with C#")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+13c1e1bf48d91ae3d492d94ba28a432119eff28a")]
 [assembly: System.Reflection.AssemblyProductAttribute("Pong with C#")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Pong with C#")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
